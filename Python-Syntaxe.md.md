@@ -34,7 +34,7 @@ Python interpret je program, který spouští váš Python kód. Protože Python
      ```
    - Na MacOS nebo Linux otevřete terminál a použijte podobný příkaz.
 
-## 1. Odsazování místo závorek
+## Odsazování místo závorek
 
 Na rozdíl od mnoha jiných jazyků, Python nepoužívá složené závorky `{}` k ohraničení bloků kódu (například v podmínkách nebo smyčkách). Místo toho Python používá odsazování (obvykle 4 mezery). Správné odsazení je klíčové pro strukturu programu.
 
