@@ -1,6 +1,6 @@
 # Python - Syntaxe
 
-Python je velmi jednoduchý jazyk na naučení, a to zejména díky své srozumitelné syntaxi, která je často přirovnávána k anglickému jazyku. Python kód se zapisuje do souborů s příponou `.py` a lze jej spouštět v jakémkoliv textovém editoru, který podporuje Python, nebo přímo z příkazové řádky.
+Python je velmi jednoduchý case-sensitive jazyk na naučení, a to zejména díky své srozumitelné syntaxi, která je často přirovnávána k anglickému jazyku. Python kód se zapisuje do souborů s příponou `.py` a lze jej spouštět v jakémkoliv textovém editoru, který podporuje Python, nebo přímo z příkazové řádky.
 
 ## Jak stáhnout Python
 
