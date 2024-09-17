@@ -1,0 +1,1 @@
+[https://www.itnetwork.cz/navrh/uml/vyvojove-diagramy](https://www.itnetwork.cz/navrh/uml/vyvojove-diagramy)
