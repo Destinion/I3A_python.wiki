@@ -3,7 +3,7 @@
 Tato wiki je určena pro výuku základů a pokročilých konceptů jazyka Python. Najdete zde přehled různých témat, která vám pomohou porozumět Pythonu a jeho praktickému využití.
 
 ## Témata
-
+0. [Vyvojove diagramy](./V-Diagramy.md)
 1. [Python - Predstaveni](./Python-Predstaveni.md)
 2. [Python - Syntaxe](./Python-Syntaxe.md)
 3. [Komentare](./Komentare.md)
